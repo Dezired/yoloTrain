@@ -1,0 +1,8 @@
+/.vscode
+/repoStructure.md
+/runs
+# add yolo models in models folder
+/models
+
+yolo_vector*
+*weights
